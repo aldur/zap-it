@@ -59,12 +59,6 @@
         commonArgs = {
           inherit src;
 
-          buildInputs = [
-            # Add additional build inputs here
-          ] ++ lib.optionals pkgs.stdenv.isDarwin [
-            # Additional darwin specific inputs can be set here
-          ];
-
           # Additional environment variables can be set directly
           # Ensure that even in case there's a `.env` file
           # or the variable DATABASE_URL is set, we rely on `.sqlx/*`
